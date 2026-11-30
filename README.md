@@ -33,6 +33,22 @@ Python 3.12; `pip install -e .` (numpy, scipy); figures also need matplotlib. Ru
 
 KEY ∈ {0006_rowland, 0060_beck}; DESIGN ∈ {C1_two_items, C2_3_per_day, C3_2_per_day}. Seeds are fixed in the design objects. Variable definitions: `paper/CODEBOOK.md`.
 
+## Where each number in the manuscript comes from
+| Manuscript element | Output file(s) in `reports/` | Script (`src/dynpsy/experiments/`) |
+|---|---|---|
+| Section 2, approximation accuracy (3% / 17%) | printed to console | `h1_approx_check.py` |
+| Table 1 (κ_min) and full κ_min table | `h1_kappa_min_table.md/.json` | `h1_kappa_min_table.py` |
+| Table 2, Kuczynski row; Section 3 pilot numbers | `h1_empirical_kuczynski/prediction.json`, `results.json` | `h1_empirical_kuczynski.py` |
+| Table 2, Rowland and Beck rows; tolerance 25%/35%, joint CI | `h1_empirical_replication/KEY/prediction.json`, `results.json`, `secondary.json` | `h1_empirical_replication.py`, `h1_replication_jointci.py` |
+| Section 3, naive-heuristic comparison | `h1_naive_heuristic.json/.md` | `h1_naive_heuristic.py` |
+| Table 3 (level learning) | `h1_level_learning_sim/KEY.json` | `h1_level_learning_sim.py` |
+| Table 4 and Section 4 (C1–C3) | `h1_counterfactual_design/DESIGN/prediction.json`, `results.json` | `h1_counterfactual_design.py` |
+| Section 4, C2 parametric bootstrap and autocovariances | `h1_c2_parametric_bootstrap.json` | `h1_c2_parametric_bootstrap.py` |
+| Figures 1–3 | written to OUTDIR | `h1_figures.py` |
+| Appendix A | describes the scripts above | — |
+
+Training-parameter estimates (a, s_w², R, κ) are in each `prediction.json`. `RESULTADOS.md` files are the author's working notes (Portuguese).
+
 ## Provenance
 This repository is a clean snapshot of the private development repository. The commit hashes cited above and in the manuscript (e.g. 1cfd530, da0017d, 4b8b9f5) refer to that development history, where predictions were frozen before scoring. The confirmatory predictions are independently timestamped in the OSF registrations yn3ve and g9qdr; the development history is available from the author on request.
 
