@@ -1,0 +1,111 @@
+{
+  "horizon_days": 120,
+  "first_origin": 21,
+  "horizons": [
+    1,
+    7
+  ],
+  "windows": [
+    3,
+    7,
+    21
+  ],
+  "n_train": 200,
+  "n_test": 200,
+  "train_seed_base": 7100000,
+  "test_seed_base": 7200000,
+  "shuffle_seed": 7300000,
+  "bootstrap_seed": 7400000,
+  "bootstrap_resamples": 2000,
+  "l2": 1.0,
+  "x0_low": 0.05,
+  "x0_high": 0.85,
+  "u_high": 0.2,
+  "c_low": 0.2,
+  "c_high": 0.6,
+  "ar2_phi1": 1.2,
+  "ar2_phi2": -0.6,
+  "ar2_mean": 0.45,
+  "ar2_noise": 0.06,
+  "lowpersist_diag_factor": 0.5,
+  "central_noise_grid": [
+    0.01,
+    0.03,
+    0.06
+  ],
+  "central_missing_grid": [
+    0.0,
+    0.1,
+    0.3
+  ],
+  "control_noise": 0.03,
+  "control_missing": 0.1,
+  "cells": [],
+  "resolved_cells": [
+    [
+      "R0_state",
+      0.03,
+      0.1
+    ],
+    [
+      "R1_iid",
+      0.03,
+      0.1
+    ],
+    [
+      "R4_memory_state",
+      0.03,
+      0.1
+    ],
+    [
+      "R2_partial",
+      0.01,
+      0.0
+    ],
+    [
+      "R2_partial",
+      0.01,
+      0.1
+    ],
+    [
+      "R2_partial",
+      0.01,
+      0.3
+    ],
+    [
+      "R2_partial",
+      0.03,
+      0.0
+    ],
+    [
+      "R2_partial",
+      0.03,
+      0.1
+    ],
+    [
+      "R2_partial",
+      0.03,
+      0.3
+    ],
+    [
+      "R2_partial",
+      0.06,
+      0.0
+    ],
+    [
+      "R2_partial",
+      0.06,
+      0.1
+    ],
+    [
+      "R2_partial",
+      0.06,
+      0.3
+    ],
+    [
+      "R3_lowpersist",
+      0.03,
+      0.1
+    ]
+  ]
+}

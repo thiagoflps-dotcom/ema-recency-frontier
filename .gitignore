@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+reports/coverage.xml
+htmlcov/
+
+# Type checking
+.mypy_cache/
+
+# Results (large/generated — use git only for config and code)
+results/
+
+# Gate 3 incremental-gain run artefacts (checkpoints, config and status JSON)
+reports/g3_*/
+
+# AS1 active-sensing run artefacts (checkpoints, config, status and results JSON)
+reports/as1_*/
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp

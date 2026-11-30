@@ -1,0 +1,54 @@
+{
+  "base": {
+    "horizon_days": 120,
+    "first_origin": 21,
+    "horizons": [
+      1,
+      7
+    ],
+    "n_train": 200,
+    "n_test": 200,
+    "train_seed_base": 7100000,
+    "test_seed_base": 7200000,
+    "shuffle_seed": 7300000,
+    "bootstrap_seed": 7400000,
+    "bootstrap_resamples": 2000,
+    "l2": 1.0,
+    "u_high": 0.2,
+    "c_low": 0.2,
+    "c_high": 0.6,
+    "lowpersist_diag_factor": 0.5,
+    "noise_grid": [
+      0.01,
+      0.03,
+      0.06
+    ],
+    "missing_rate": 0.1,
+    "oracle_noise": 0.03
+  },
+  "missing_rate": 0.1,
+  "min_relevant_gain": 0.001,
+  "cells": [
+    [
+      "diag",
+      8.0,
+      "rescaled",
+      5,
+      0.06
+    ],
+    [
+      "diag",
+      8.0,
+      "rescaled",
+      3,
+      0.03
+    ],
+    [
+      "diag",
+      4.0,
+      "rescaled",
+      3,
+      0.06
+    ]
+  ]
+}

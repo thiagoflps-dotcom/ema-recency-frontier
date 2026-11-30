@@ -1,0 +1,49 @@
+# requirements-dev.lock
+# Versões exatas de todas as dependências diretas e transitivas instaladas.
+# Gerado em: 2026-07-11
+# Runtime: Python 3.12.10
+# Plataforma: Windows 11 (win_amd64)
+# Ambiente: .venv312 (venv existente, pip install -e . após adicionar scipy)
+# Comando de geração: python -m pip freeze --exclude-editable
+# Finalidade: Gate 2 — amostragem categórica, log-verossimilhança ordinal e
+# recuperação de parâmetros (E1/E2), otimização numérica via scipy.optimize
+# (docs/decisions.md — dependência SciPy autorizada explicitamente pelo
+# pesquisador para este gate)
+#
+# Para recriar o ambiente:
+#   py -3.12 -m venv .venv312
+#   .venv312\Scripts\python -m pip install --upgrade pip
+#   .venv312\Scripts\python -m pip install -r requirements-dev.lock
+#   .venv312\Scripts\python -m pip install -e . --no-deps
+#
+# NumPy foi adicionada em rodada anterior como dependência científica
+# fundacional mínima (SVD, posto numérico, valores singulares, número de
+# condição). SciPy foi adicionada nesta rodada exclusivamente para
+# scipy.optimize (otimização numérica multidimensional dos experimentos E1/E2);
+# nenhum otimizador próprio foi implementado. pandas e scikit-learn permanecem
+# NÃO incluídas — serão adicionadas somente nos marcos que as requererem.
+
+annotated-types==0.7.0
+ast-serialize==0.5.0
+colorama==0.4.6
+coverage==7.14.3
+iniconfig==2.3.0
+librt==0.11.0
+mypy==2.1.0
+mypy-extensions==1.1.0
+numpy==2.5.1
+packaging==26.2
+pathspec==1.1.1
+pluggy==1.6.0
+pydantic==2.13.4
+pydantic-core==2.46.4
+Pygments==2.20.0
+pytest==9.1.1
+pytest-cov==7.1.0
+PyYAML==6.0.3
+ruff==0.15.20
+scipy==1.18.0
+scipy-stubs==1.18.0.0
+types-PyYAML==6.0.12.20260518
+typing-inspection==0.4.2
+typing_extensions==4.15.0

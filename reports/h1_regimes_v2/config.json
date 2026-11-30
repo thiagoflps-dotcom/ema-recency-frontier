@@ -1,0 +1,136 @@
+{
+  "horizon_days": 120,
+  "first_origin": 21,
+  "horizons": [
+    1,
+    7
+  ],
+  "n_train": 200,
+  "n_test": 200,
+  "train_seed_base": 7100000,
+  "test_seed_base": 7200000,
+  "shuffle_seed": 7300000,
+  "bootstrap_seed": 7400000,
+  "bootstrap_resamples": 2000,
+  "l2": 1.0,
+  "u_high": 0.2,
+  "c_low": 0.2,
+  "c_high": 0.6,
+  "lowpersist_diag_factor": 0.5,
+  "noise_grid": [
+    0.01,
+    0.03,
+    0.06
+  ],
+  "missing_rate": 0.1,
+  "oracle_noise": 0.03,
+  "cells": [
+    [
+      "partial",
+      "high",
+      "individual",
+      0.01
+    ],
+    [
+      "partial",
+      "high",
+      "individual",
+      0.03
+    ],
+    [
+      "partial",
+      "high",
+      "individual",
+      0.06
+    ],
+    [
+      "partial",
+      "high",
+      "fixed",
+      0.01
+    ],
+    [
+      "partial",
+      "high",
+      "fixed",
+      0.03
+    ],
+    [
+      "partial",
+      "high",
+      "fixed",
+      0.06
+    ],
+    [
+      "partial",
+      "low",
+      "individual",
+      0.01
+    ],
+    [
+      "partial",
+      "low",
+      "individual",
+      0.03
+    ],
+    [
+      "partial",
+      "low",
+      "individual",
+      0.06
+    ],
+    [
+      "partial",
+      "low",
+      "fixed",
+      0.01
+    ],
+    [
+      "partial",
+      "low",
+      "fixed",
+      0.03
+    ],
+    [
+      "partial",
+      "low",
+      "fixed",
+      0.06
+    ],
+    [
+      "oracle",
+      "high",
+      "individual",
+      0.03
+    ],
+    [
+      "oracle",
+      "high",
+      "fixed",
+      0.03
+    ],
+    [
+      "oracle",
+      "low",
+      "individual",
+      0.03
+    ],
+    [
+      "oracle",
+      "low",
+      "fixed",
+      0.03
+    ]
+  ],
+  "feature_sets": [
+    "inst",
+    "mean7",
+    "mean21",
+    "win21",
+    "shuf21",
+    "ewma0.1",
+    "ewma0.3",
+    "cummean",
+    "inst+cummean"
+  ]
+}

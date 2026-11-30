@@ -1,0 +1,23 @@
+# Example infrastructure run configuration — M1
+#
+# This file demonstrates all infrastructure-level configuration options.
+# Scientific parameters (state dimensions, matrices, noise) are NOT present
+# here because decisions D01–D13 are still OPEN. Adding a non-empty
+# 'scientific:' section will raise OpenDecisionError.
+#
+# See docs/decisions.md for the status of each decision.
+
+run:
+  run_id: example_run_001        # Required. Alphanumeric, hyphens, underscores only.
+  experiment: infrastructure_test # Required. Used to organise results/.
+  description: "Example run for infrastructure smoke-test"
+
+  seeds:
+    global_seed: 42              # Required. Must be >= 0. No default.
+
+  logging:
+    level: INFO                  # DEBUG | INFO | WARNING | ERROR | CRITICAL
+    # file: results/infrastructure_test/example_run_001/execution.log
+
+  results:
+    base_dir: results            # Base directory for all run outputs.
