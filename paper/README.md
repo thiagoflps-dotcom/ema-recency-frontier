@@ -34,3 +34,22 @@ Python 3.12; `pip install -e .` (numpy, scipy); figures also need matplotlib. Ru
 KEY ∈ {0006_rowland, 0060_beck}; DESIGN ∈ {C1_two_items, C2_3_per_day, C3_2_per_day}. Seeds are fixed in the design objects. Variable definitions: `paper/CODEBOOK.md`.
 
 Code outside `src/dynpsy/experiments/h1_*` belongs to the wider project this paper came from and is not needed to reproduce it.
+
+## Follow-up study (H2): transfer of predicted recency gains across sampling frequencies
+
+Code and frozen outputs for the short report *"Limited transfer of predicted recency gains across sampling
+frequencies: a preregistered test in experience sampling"* (preregistration: https://doi.org/10.17605/OSF.IO/XSNJ9;
+protocol copy in `docs/h2/PREREGISTRATION_H2.md`). Data: openESM 0024 (Hasselhorn et al., 2022; Zenodo record
+22953032, CC BY-NC 4.0), file `0024_hasselhorn_ts.tsv`, not redistributed (SHA-256 in `paper/DATA_SHA256SUMS`).
+
+| Step | Command | Output (reports/…) | Status |
+|---|---|---|---|
+| Exploratory fits on burned data (Rowland 0006, train) | `python -m dynpsy.experiments.h2_twoscale_fit ROWLAND_DATA`; `… h2_drift_fit ROWLAND_DATA` | h2_frequency/fit_rowland_train*.json | exploratory |
+| Exploratory retrodiction of the C2/C3 counterfactuals | `… h2_twoscale_retro MODEL REPS ROWLAND_DATA`; `… h2_drift_retro ROWLAND_DATA MODEL REPS`; `… h2_hetero_retro ROWLAND_DATA REPS` | h2_frequency/retro_*.json | exploratory |
+| Frozen predictions (commit a764ee8, sha256 2b592e35…) | `python -m dynpsy.experiments.h2_hasselhorn predict HASSELHORN_DATA` | h2_hasselhorn/prediction.json | confirmatory |
+| Cross-prediction matrix (commit a1b0ea6) | `python -m dynpsy.experiments.h2_hasselhorn_cross HASSELHORN_DATA REPS` | h2_hasselhorn/prediction_cross.json | pre-registered addendum |
+| Operating characteristics of the criteria | `python -m dynpsy.experiments.h2_hasselhorn_power HASSELHORN_DATA REPS` | h2_hasselhorn/operating_characteristics*.json | pre-registration support |
+| Confirmatory score (commit 712e9fd, after OSF registration) | `python -m dynpsy.experiments.h2_hasselhorn score HASSELHORN_DATA` | h2_hasselhorn/results.json | confirmatory |
+
+Commit hashes refer to the author's development repository; this package reproduces `results.json` exactly
+from the frozen `prediction.json` (checked 2026-12-08). Unit tests: `pytest tests/unit/test_h2_hasselhorn.py`.
