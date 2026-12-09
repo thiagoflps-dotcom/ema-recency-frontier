@@ -1,0 +1,218 @@
+{
+ "0001": {
+  "item": "nervous",
+  "rows": 4372,
+  "persons": 79,
+  "day_range": [
+   1,
+   14
+  ],
+  "beep_range": [
+   1,
+   4
+  ],
+  "nonmissing_frac": 0.903,
+  "persons_ge30_obs": 75,
+  "median_obs": 53
+ },
+ "0003": {
+  "item": "depressed",
+  "rows": 3109,
+  "persons": 122,
+  "day_range": [
+   0,
+   9
+  ],
+  "beep_range": [
+   1,
+   4
+  ],
+  "nonmissing_frac": 0.985,
+  "persons_ge30_obs": 2,
+  "median_obs": 25
+ },
+ "0008": {
+  "item": "depressed",
+  "rows": 11865,
+  "persons": 114,
+  "day_range": [
+   1,
+   21
+  ],
+  "beep_range": [
+   1,
+   5
+  ],
+  "nonmissing_frac": 0.921,
+  "persons_ge30_obs": 113,
+  "median_obs": 99
+ },
+ "0011": {
+  "item": "sad",
+  "rows": 6329,
+  "persons": 95,
+  "day_range": null,
+  "beep_range": null,
+  "nonmissing_frac": 0.904,
+  "persons_ge30_obs": 95,
+  "median_obs": 61
+ },
+ "0012": {
+  "item": "sad",
+  "rows": 9800,
+  "persons": 100,
+  "day_range": [
+   1,
+   14
+  ],
+  "beep_range": [
+   1,
+   7
+  ],
+  "nonmissing_frac": 0.888,
+  "persons_ge30_obs": 100,
+  "median_obs": 90
+ },
+ "0031": {
+  "item": "sad",
+  "rows": 9800,
+  "persons": 100,
+  "day_range": [
+   1,
+   14
+  ],
+  "beep_range": [
+   1,
+   98
+  ],
+  "nonmissing_frac": 0.888,
+  "persons_ge30_obs": 100,
+  "median_obs": 90
+ },
+ "0032": {
+  "item": "sad",
+  "rows": 29431,
+  "persons": 179,
+  "day_range": [
+   1,
+   25
+  ],
+  "beep_range": null,
+  "nonmissing_frac": 0.998,
+  "persons_ge30_obs": 179,
+  "median_obs": 170
+ },
+ "0042": {
+  "item": "sad",
+  "rows": 17761,
+  "persons": 342,
+  "day_range": [
+   1,
+   12
+  ],
+  "beep_range": null,
+  "nonmissing_frac": 0.996,
+  "persons_ge30_obs": 304,
+  "median_obs": 57
+ },
+ "0043": {
+  "item": "sad",
+  "rows": 11683,
+  "persons": 330,
+  "day_range": [
+   1,
+   11
+  ],
+  "beep_range": null,
+  "nonmissing_frac": 0.992,
+  "persons_ge30_obs": 264,
+  "median_obs": 38
+ },
+ "0044": {
+  "item": "sad",
+  "rows": 8768,
+  "persons": 396,
+  "day_range": null,
+  "beep_range": null,
+  "nonmissing_frac": 0.992,
+  "persons_ge30_obs": 152,
+  "median_obs": 23
+ },
+ "0052": {
+  "item": "depressed",
+  "rows": 9135,
+  "persons": 145,
+  "day_range": [
+   1,
+   21
+  ],
+  "beep_range": [
+   1,
+   3
+  ],
+  "nonmissing_frac": 0.904,
+  "persons_ge30_obs": 143,
+  "median_obs": 59
+ },
+ "0058": {
+  "item": "sad",
+  "rows": 15918,
+  "persons": 379,
+  "day_range": [
+   1,
+   7
+  ],
+  "beep_range": [
+   1,
+   6
+  ],
+  "nonmissing_frac": 0.742,
+  "persons_ge30_obs": 276,
+  "median_obs": 36
+ },
+ "0059": {
+  "item": "nervous",
+  "rows": 3780,
+  "persons": 70,
+  "day_range": [
+   1,
+   9
+  ],
+  "beep_range": [
+   1,
+   6
+  ],
+  "nonmissing_frac": 0.89,
+  "persons_ge30_obs": 70,
+  "median_obs": 49
+ },
+ "0063": {
+  "item": "down",
+  "rows": 8491,
+  "persons": 173,
+  "day_range": [
+   1,
+   5
+  ],
+  "beep_range": [
+   1,
+   10
+  ],
+  "nonmissing_frac": 0.607,
+  "persons_ge30_obs": 99,
+  "median_obs": 32
+ },
+ "0071": {
+  "item": "sad",
+  "rows": 127890,
+  "persons": 2855,
+  "day_range": [
+   1,
+   39
+  ],
+  "beep_range": null,
+  "nonmissing_frac": 0.738,
+  "persons_ge30_obs": 1281,
+  "median_obs": 25
+ }
+}

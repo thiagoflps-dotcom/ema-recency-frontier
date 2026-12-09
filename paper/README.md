@@ -53,3 +53,24 @@ protocol copy in `docs/h2/PREREGISTRATION_H2.md`). Data: openESM 0024 (Hasselhor
 
 Commit hashes refer to the author's development repository; this package reproduces `results.json` exactly
 from the frozen `prediction.json` (checked 2026-12-08). Unit tests: `pytest tests/unit/test_h2_hasselhorn.py`.
+
+## Atlas: multi-dataset transport test (openESM)
+
+Code and frozen outputs for *"Does a reliability-based recency criterion transport across experience-sampling
+datasets? A preregistered multi-dataset test with a held-out reserve"*. Preregistration:
+https://doi.org/10.17605/OSF.IO/XV6K4 (protocol copy: `reports/atlas/PREREGISTRO_ATLAS_rascunho.md`, in Portuguese).
+Data: openESM datasets on Zenodo, not redistributed; records and SHA-256 in `reports/atlas/DATA_MANIFEST_dev.json`
+and `reports/atlas/reserve/DATA_MANIFEST_reserve.json`. Put the development TSVs in `DEV/` and the reserve TSVs in `RES/`.
+
+| Step | Command | Output (reports/atlas/…) | Status |
+|---|---|---|---|
+| Design and reserve draw (seed 20261205) | `python -m dynpsy.atlas.design` | design_v1.json, DESIGN_v1.md | design |
+| Operating characteristics 4b-i (simulated values on real masks) | `python -m dynpsy.atlas.oc_sim DEV`; `… oc_gate`; `… oc_summary`; `… oc_gate_summary` | oc_4b_i/, oc_4b_i_gate/ | pre-registration support |
+| Predictions + applicability gate (frozen) | `python -m dynpsy.atlas.predict DEV dev`; `… predict RES reserve` | predict/, reserve/predict/ | confirmatory |
+| Decision thresholds 4b-ii | `python -m dynpsy.atlas.oc_4b_ii DEV 300 dev`; `… RES 300 reserve` | oc_4b_ii/, reserve/oc_4b_ii/ | confirmatory |
+| Score (after OSF registration) | `python -m dynpsy.atlas.score DEV`; `… score RES reserve 3 4` | score/, reserve/score/ | confirmatory |
+| Discretized-score sensitivity | `python -m dynpsy.atlas.score_disc DEV`; `… score_disc RES reserve 3 4` | score_disc/, reserve/score_disc/ | post hoc |
+| E1–E3 | `python -m dynpsy.atlas.explore_e1e3` | explore/e1e3.json | exploratory (pre-registered) |
+
+Every stage refuses to overwrite completed outputs. Commit hashes in the manuscript refer to the author's
+development repository; this package contains the same files.

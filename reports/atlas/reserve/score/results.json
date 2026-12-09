@@ -1,0 +1,133 @@
+{
+ "primary": {
+  "groups": {
+   "fisher": {
+    "g_pred": 0.04309293872727865,
+    "g_obs": 0.07779813739649827,
+    "lo": 0.04976212832281383,
+    "hi": 0.10742871070131438,
+    "e": 0.03470519866921962,
+    "consistent": false,
+    "obs_class": "relevant",
+    "n_persons": 52
+   },
+   "kullar": {
+    "g_pred": 0.057334934295480686,
+    "g_obs": 0.10546818592280936,
+    "lo": 0.040509572427931836,
+    "hi": 0.2002848950347285,
+    "e": 0.04813325162732868,
+    "consistent": true,
+    "obs_class": "relevant",
+    "n_persons": 96
+   },
+   "lydonstaley": {
+    "g_pred": 0.09722646837643023,
+    "g_obs": 0.10205242167028283,
+    "lo": 0.06400907621384591,
+    "hi": 0.13913728296881137,
+    "e": 0.004825953293852603,
+    "consistent": true,
+    "obs_class": "relevant",
+    "n_persons": 69
+   },
+   "neubauer": {
+    "g_pred": 0.06062265151426189,
+    "g_obs": 0.048713954506621075,
+    "lo": -0.0007893295541362383,
+    "hi": 0.0984847300127744,
+    "e": -0.011908697007640814,
+    "consistent": true,
+    "obs_class": "inconclusive",
+    "n_persons": 109
+   }
+  },
+  "datasets": {
+   "0005": {
+    "g_pred": 0.06502660112391286,
+    "g_obs": 0.06303617827956312,
+    "lo": 0.020251104881467117,
+    "hi": 0.11166238001261022,
+    "e": -0.0019904228443497346,
+    "consistent": true,
+    "obs_class": "relevant",
+    "n_persons": 51
+   },
+   "0037": {
+    "g_pred": 0.04309293872727865,
+    "g_obs": 0.07779813739649827,
+    "lo": 0.049185002677986575,
+    "hi": 0.10851320102967107,
+    "e": 0.03470519866921962,
+    "consistent": false,
+    "obs_class": "relevant",
+    "n_persons": 52
+   },
+   "0045": {
+    "g_pred": 0.057334934295480686,
+    "g_obs": 0.10546818592280936,
+    "lo": 0.03936660645075039,
+    "hi": 0.19703819298035938,
+    "e": 0.04813325162732868,
+    "consistent": true,
+    "obs_class": "relevant",
+    "n_persons": 96
+   },
+   "0055": {
+    "g_pred": 0.09722646837643023,
+    "g_obs": 0.10205242167028283,
+    "lo": 0.06635449290955606,
+    "hi": 0.1425164249827612,
+    "e": 0.004825953293852603,
+    "consistent": true,
+    "obs_class": "relevant",
+    "n_persons": 69
+   },
+   "0062": {
+    "g_pred": 0.06062265151426189,
+    "g_obs": 0.048713954506621075,
+    "lo": 0.0004267248461204426,
+    "hi": 0.09825218746106495,
+    "e": -0.011908697007640814,
+    "consistent": true,
+    "obs_class": "inconclusive",
+    "n_persons": 109
+   }
+  },
+  "n_groups_scored": 4,
+  "n_groups_total": 6,
+  "H1": {
+   "consistent": 3,
+   "of": 4,
+   "supported": true
+  },
+  "H2": {
+   "relevant": 3,
+   "of": 4,
+   "supported": false
+  },
+  "H3D": "not testable (declared before scoring)",
+  "extrapolation_groups": {
+   "dartmouth": {
+    "g_pred": 0.06502660112391286,
+    "g_obs": 0.06303617827956312,
+    "lo": 0.02009038636419041,
+    "hi": 0.1078024435598744,
+    "e": -0.0019904228443497346,
+    "consistent": true,
+    "obs_class": "relevant",
+    "n_persons": 51
+   }
+  },
+  "thresholds": [
+   3,
+   4
+  ],
+  "E0_spearman": {
+   "rho": 0.0,
+   "p_perm": 1.0
+  }
+ },
+ "registration": "https://doi.org/10.17605/OSF.IO/XV6K4 (section 6, reserve)",
+ "status": "completed"
+}

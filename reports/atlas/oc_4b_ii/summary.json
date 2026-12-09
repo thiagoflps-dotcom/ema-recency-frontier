@@ -1,0 +1,28 @@
+{
+ "reps": 300,
+ "n_groups_estimable": 7,
+ "h1_frac_mean": 0.9665873015873016,
+ "h1_frac_p05": 0.8571428571428571,
+ "h2_frac_mean": 0.9775396825396825,
+ "h2_frac_p05": 0.8571428571428571,
+ "h3d_testable_frac": 0.0,
+ "per_group_consistent": {
+  "blanke": 0.9133333333333333,
+  "fried": 0.8666666666666667,
+  "kuppens": 1.0,
+  "marian": 0.9733333333333334,
+  "mostajabi": 1.0,
+  "muenster": 1.0,
+  "westhoff": 0.9933333333333333
+ },
+ "per_group_relevant": {
+  "blanke": 0.9533333333333334,
+  "fried": 0.8733333333333333,
+  "kuppens": 1.0,
+  "marian": 0.9966666666666667,
+  "mostajabi": 1.0,
+  "muenster": 1.0,
+  "westhoff": 1.0
+ },
+ "status": "completed"
+}

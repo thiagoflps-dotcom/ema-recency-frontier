@@ -1,0 +1,58 @@
+{
+ "0004": {
+  "zenodo_record": 17347426,
+  "version": "1.0.0",
+  "file": "0004_wang_ts.tsv",
+  "sha256": "11adfed10a7696b0aa12463d5738d39de3c5dded3a3a761267f9368743096212",
+  "bytes": 1394843,
+  "md5_ok": true
+ },
+ "0005": {
+  "zenodo_record": 17347403,
+  "version": "1.0.0",
+  "file": "0005_wang_ts.tsv",
+  "sha256": "7d1f854a956783eaa31c59a85afd6fdf8ea32d5ddc980a38e51ebea2302cbdb5",
+  "bytes": 8774039,
+  "md5_ok": true
+ },
+ "0037": {
+  "zenodo_record": 17348070,
+  "version": "1.0.0",
+  "file": "0037_fisher_ts.tsv",
+  "sha256": "7d84222baa9f323619b3988e2593d6905c66289622084ba1ef12d25f042ab460",
+  "bytes": 916512,
+  "md5_ok": true
+ },
+ "0045": {
+  "zenodo_record": 17347799,
+  "version": "1.0.0",
+  "file": "0045_kullar_ts.tsv",
+  "sha256": "9fbc33837e9bfcc5cd05b8549168727532720fa30fa9052887b76e39dacc1666",
+  "bytes": 229503,
+  "md5_ok": true
+ },
+ "0053": {
+  "zenodo_record": 22809689,
+  "version": "2.0.0",
+  "file": "0053_stevens_ts.tsv",
+  "sha256": "dbbbdda60145847a3c63404718f456ca1100dba0870c9644de27be2ef98bede6",
+  "bytes": 546093,
+  "md5_ok": true
+ },
+ "0055": {
+  "zenodo_record": 22809736,
+  "version": "2.0.0",
+  "file": "0055_wang_ts.tsv",
+  "sha256": "4c47538856280957a4487a72d9fd30e1575cb14ca710e3c654ed7ee784352495",
+  "bytes": 649800,
+  "md5_ok": true
+ },
+ "0062": {
+  "zenodo_record": 17347975,
+  "version": "1.0.0",
+  "file": "0062_neubauer_ts.tsv",
+  "sha256": "1c27ae6f25d972f870c836791a9906493cab4ce395c2d70754329750c4019293",
+  "bytes": 6917023,
+  "md5_ok": true
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "reps": 300,
+ "n_groups_estimable": 4,
+ "h1_frac_mean": 0.9283333333333333,
+ "h1_frac_p05": 0.75,
+ "h2_frac_mean": 0.9966666666666667,
+ "h2_frac_p05": 1.0,
+ "h3d_testable_frac": 0.0,
+ "per_group_consistent": {
+  "fisher": 0.76,
+  "kullar": 0.93,
+  "lydonstaley": 0.9866666666666667,
+  "neubauer": 0.9633333333333334
+ },
+ "per_group_relevant": {
+  "fisher": 0.92,
+  "kullar": 0.9933333333333333,
+  "lydonstaley": 1.0,
+  "neubauer": 1.0
+ },
+ "status": "completed"
+}

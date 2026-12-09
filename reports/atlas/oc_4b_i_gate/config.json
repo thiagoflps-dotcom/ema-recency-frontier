@@ -1,0 +1,13 @@
+{
+ "stage": "4b-i gate",
+ "status": "completed",
+ "reps": 300,
+ "gate": {
+  "boot": 200,
+  "max_invalid": 0.1,
+  "max_ratio": 3.0,
+  "riccati": 3000
+ },
+ "seed_rule": "same as oc_4b_i; gate seed = seed+7919*(dataset_index_in_group+1)",
+ "parent_commit": "316deace55be950a9396391266ba6928eaa2effd"
+}

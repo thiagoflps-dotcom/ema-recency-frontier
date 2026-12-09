@@ -1,0 +1,269 @@
+{
+  "catalog_sha256": "ac01df51b778d897b25d8c33311b73cb2a537656b4695559ce65f7c73446324c",
+  "seed": 20261205,
+  "fraction": 0.3333333333333333,
+  "burned": {
+    "0039": "H1 pilot (Kuczynski)",
+    "0006": "H1 replication, counterfactuals, H2 exploration (Rowland)",
+    "0060": "H1 replication (Beck)",
+    "0024": "H2 confirmatory (Hasselhorn)",
+    "0033": "prereg v1.2.2 stage 1 (Fisher)",
+    "0010": "prereg v1.2.2 stage 2 (Geschwind)"
+  },
+  "groups_by_stratum": {
+    "high": [
+      "blanke",
+      "gainey",
+      "kullar",
+      "kuppens",
+      "lydonstaley",
+      "mostajabi",
+      "muenster",
+      "neubauer",
+      "stevens",
+      "vanwoerkom",
+      "westhoff"
+    ],
+    "low": [
+      "dartmouth",
+      "fisher",
+      "fried",
+      "hawks",
+      "marian"
+    ]
+  },
+  "reserve_groups": {
+    "high": [
+      "kullar",
+      "lydonstaley",
+      "neubauer",
+      "stevens"
+    ],
+    "low": [
+      "dartmouth",
+      "fisher"
+    ]
+  },
+  "datasets": [
+    {
+      "dataset_id": "0001",
+      "group": "fried",
+      "primary_item": "nervous",
+      "domain": "anxious",
+      "n_categories": 5,
+      "stratum": "low",
+      "flags": "no sad item",
+      "split": "development"
+    },
+    {
+      "dataset_id": "0003",
+      "group": "hawks",
+      "primary_item": "depressed",
+      "domain": "sad/depressed",
+      "n_categories": 5,
+      "stratum": "low",
+      "flags": "frequency wording since last survey",
+      "split": "development"
+    },
+    {
+      "dataset_id": "0004",
+      "group": "dartmouth",
+      "primary_item": "anxious",
+      "domain": "anxious",
+      "n_categories": 5,
+      "stratum": "low",
+      "flags": "1/day irregular; sad item conditional",
+      "split": "reserve"
+    },
+    {
+      "dataset_id": "0005",
+      "group": "dartmouth",
+      "primary_item": "depressed",
+      "domain": "sad/depressed",
+      "n_categories": 4,
+      "stratum": "low",
+      "flags": "3/week; schizophrenia sample",
+      "split": "reserve"
+    },
+    {
+      "dataset_id": "0008",
+      "group": "westhoff",
+      "primary_item": "depressed",
+      "domain": "sad/depressed",
+      "n_categories": 101,
+      "stratum": "high",
+      "flags": "",
+      "split": "development"
+    },
+    {
+      "dataset_id": "0011",
+      "group": "kuppens",
+      "primary_item": "sad",
+      "domain": "sad/depressed",
+      "n_categories": 100,
+      "stratum": "high",
+      "flags": "",
+      "split": "development"
+    },
+    {
+      "dataset_id": "0012",
+      "group": "kuppens",
+      "primary_item": "sad",
+      "domain": "sad/depressed",
+      "n_categories": 101,
+      "stratum": "high",
+      "flags": "",
+      "split": "development"
+    },
+    {
+      "dataset_id": "0031",
+      "group": "kuppens",
+      "primary_item": "sad",
+      "domain": "sad/depressed",
+      "n_categories": 101,
+      "stratum": "high",
+      "flags": "",
+      "split": "development"
+    },
+    {
+      "dataset_id": "0032",
+      "group": "kuppens",
+      "primary_item": "sad",
+      "domain": "sad/depressed",
+      "n_categories": 101,
+      "stratum": "high",
+      "flags": "coauthor Lischetzke shared with burned 0024",
+      "split": "development"
+    },
+    {
+      "dataset_id": "0037",
+      "group": "fisher",
+      "primary_item": "down",
+      "domain": "sad/depressed",
+      "n_categories": 101,
+      "stratum": "low",
+      "flags": "lab of burned 0033",
+      "split": "reserve"
+    },
+    {
+      "dataset_id": "0042",
+      "group": "mostajabi",
+      "primary_item": "sad",
+      "domain": "sad/depressed",
+      "n_categories": 101,
+      "stratum": "high",
+      "flags": "",
+      "split": "development"
+    },
+    {
+      "dataset_id": "0043",
+      "group": "mostajabi",
+      "primary_item": "sad",
+      "domain": "sad/depressed",
+      "n_categories": 101,
+      "stratum": "high",
+      "flags": "",
+      "split": "development"
+    },
+    {
+      "dataset_id": "0044",
+      "group": "mostajabi",
+      "primary_item": "sad",
+      "domain": "sad/depressed",
+      "n_categories": 101,
+      "stratum": "high",
+      "flags": "schedule unclear",
+      "split": "development"
+    },
+    {
+      "dataset_id": "0045",
+      "group": "kullar",
+      "primary_item": "sad",
+      "domain": "sad/depressed",
+      "n_categories": 7,
+      "stratum": "high",
+      "flags": "wording unclear",
+      "split": "reserve"
+    },
+    {
+      "dataset_id": "0052",
+      "group": "marian",
+      "primary_item": "depressed",
+      "domain": "sad/depressed",
+      "n_categories": 4,
+      "stratum": "low",
+      "flags": "PHQ-type frequency wording",
+      "split": "development"
+    },
+    {
+      "dataset_id": "0053",
+      "group": "stevens",
+      "primary_item": "depressed",
+      "domain": "sad/depressed",
+      "n_categories": 101,
+      "stratum": "high",
+      "flags": "wording not fully clear",
+      "split": "reserve"
+    },
+    {
+      "dataset_id": "0055",
+      "group": "lydonstaley",
+      "primary_item": "sad",
+      "domain": "sad/depressed",
+      "n_categories": 100,
+      "stratum": "high",
+      "flags": "",
+      "split": "reserve"
+    },
+    {
+      "dataset_id": "0058",
+      "group": "gainey",
+      "primary_item": "sad",
+      "domain": "sad/depressed",
+      "n_categories": 5,
+      "stratum": "high",
+      "flags": "wording 'recently'",
+      "split": "development"
+    },
+    {
+      "dataset_id": "0059",
+      "group": "blanke",
+      "primary_item": "nervous",
+      "domain": "anxious",
+      "n_categories": 7,
+      "stratum": "high",
+      "flags": "",
+      "split": "development"
+    },
+    {
+      "dataset_id": "0062",
+      "group": "neubauer",
+      "primary_item": "sad",
+      "domain": "sad/depressed",
+      "n_categories": 7,
+      "stratum": "high",
+      "flags": "",
+      "split": "reserve"
+    },
+    {
+      "dataset_id": "0063",
+      "group": "vanwoerkom",
+      "primary_item": "down",
+      "domain": "sad/depressed",
+      "n_categories": 7,
+      "stratum": "high",
+      "flags": "",
+      "split": "development"
+    },
+    {
+      "dataset_id": "0071",
+      "group": "muenster",
+      "primary_item": "sad",
+      "domain": "sad/depressed",
+      "n_categories": 6,
+      "stratum": "high",
+      "flags": "same group as 0056/0057 (excluded: context-specific items)",
+      "split": "development"
+    }
+  ]
+}

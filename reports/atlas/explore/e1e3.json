@@ -1,0 +1,221 @@
+{
+ "rows": [
+  {
+   "dataset": "0001",
+   "split": "dev",
+   "e": 0.015806565303138377,
+   "rel_abs_e": 0.45697479077912234,
+   "beeps_per_day": 4,
+   "mean_len": 56.0,
+   "test_missing": 0.06190476190476191,
+   "grid_slot": 1,
+   "n_categories": 5,
+   "domain": "anxiety"
+  },
+  {
+   "dataset": "0008",
+   "split": "dev",
+   "e": 0.046007194383487576,
+   "rel_abs_e": 0.670740070402445,
+   "beeps_per_day": 5,
+   "mean_len": 104.99115044247787,
+   "test_missing": 0.10282343025705858,
+   "grid_slot": 1,
+   "n_categories": 101,
+   "domain": "sadness"
+  },
+  {
+   "dataset": "0011",
+   "split": "dev",
+   "e": 0.0073452536639523475,
+   "rel_abs_e": 0.09531373750756086,
+   "beeps_per_day": null,
+   "mean_len": 66.59782608695652,
+   "test_missing": 0.09497645211930926,
+   "grid_slot": 0,
+   "n_categories": 100,
+   "domain": "sadness"
+  },
+  {
+   "dataset": "0012",
+   "split": "dev",
+   "e": 0.018169072395236924,
+   "rel_abs_e": 0.9099761253755579,
+   "beeps_per_day": 7,
+   "mean_len": 98.0,
+   "test_missing": 0.1190721649484536,
+   "grid_slot": 1,
+   "n_categories": 101,
+   "domain": "sadness"
+  },
+  {
+   "dataset": "0032",
+   "split": "dev",
+   "e": -0.0023957041706929166,
+   "rel_abs_e": 0.034293481707387816,
+   "beeps_per_day": null,
+   "mean_len": 164.56179775280899,
+   "test_missing": 0.0032040472175379428,
+   "grid_slot": 0,
+   "n_categories": 101,
+   "domain": "sadness"
+  },
+  {
+   "dataset": "0042",
+   "split": "dev",
+   "e": 0.013590665105110006,
+   "rel_abs_e": 0.19934708477115143,
+   "beeps_per_day": null,
+   "mean_len": 57.0990099009901,
+   "test_missing": 0.001954215522054718,
+   "grid_slot": 0,
+   "n_categories": 101,
+   "domain": "sadness"
+  },
+  {
+   "dataset": "0043",
+   "split": "dev",
+   "e": 0.02338593665330848,
+   "rel_abs_e": 0.4629090878685408,
+   "beeps_per_day": null,
+   "mean_len": 39.34090909090909,
+   "test_missing": 0.0013729977116704805,
+   "grid_slot": 0,
+   "n_categories": 101,
+   "domain": "sadness"
+  },
+  {
+   "dataset": "0052",
+   "split": "dev",
+   "e": 0.07066848719193397,
+   "rel_abs_e": 1.2207063616804241,
+   "beeps_per_day": 3,
+   "mean_len": 63.0,
+   "test_missing": 0.08208955223880597,
+   "grid_slot": 1,
+   "n_categories": 4,
+   "domain": "sadness"
+  },
+  {
+   "dataset": "0059",
+   "split": "dev",
+   "e": -0.006558671362837568,
+   "rel_abs_e": 0.12333452882408415,
+   "beeps_per_day": 6,
+   "mean_len": 54.0,
+   "test_missing": 0.07424242424242425,
+   "grid_slot": 1,
+   "n_categories": 7,
+   "domain": "anxiety"
+  },
+  {
+   "dataset": "0071",
+   "split": "dev",
+   "e": 0.018593574479905367,
+   "rel_abs_e": 0.41899136834461137,
+   "beeps_per_day": null,
+   "mean_len": 90.17291666666667,
+   "test_missing": 0.24943477277865703,
+   "grid_slot": 0,
+   "n_categories": 6,
+   "domain": "sadness"
+  },
+  {
+   "dataset": "0037",
+   "split": "reserve",
+   "e": 0.03470519866921962,
+   "rel_abs_e": 0.8053569724928173,
+   "beeps_per_day": 4,
+   "mean_len": 122.59615384615384,
+   "test_missing": 0.17532971295577968,
+   "grid_slot": 1,
+   "n_categories": 101,
+   "domain": "sadness"
+  },
+  {
+   "dataset": "0045",
+   "split": "reserve",
+   "e": 0.04813325162732868,
+   "rel_abs_e": 0.8395100163413406,
+   "beeps_per_day": 5,
+   "mean_len": 70.0,
+   "test_missing": 0.09598214285714286,
+   "grid_slot": 1,
+   "n_categories": 7,
+   "domain": "sadness"
+  },
+  {
+   "dataset": "0055",
+   "split": "reserve",
+   "e": 0.004825953293852603,
+   "rel_abs_e": 0.04963620888879799,
+   "beeps_per_day": 6,
+   "mean_len": 124.91304347826087,
+   "test_missing": 0.12260967379077616,
+   "grid_slot": 1,
+   "n_categories": 100,
+   "domain": "sadness"
+  },
+  {
+   "dataset": "0062",
+   "split": "reserve",
+   "e": -0.011908697007640814,
+   "rel_abs_e": 0.1964397252541686,
+   "beeps_per_day": 5,
+   "mean_len": 68.35779816513761,
+   "test_missing": 0.20866666666666667,
+   "grid_slot": 1,
+   "n_categories": 7,
+   "domain": "sadness"
+  }
+ ],
+ "E1_spearman": {
+  "beeps_per_day": {
+   "n": 9,
+   "e": -0.4873397172404482,
+   "rel_abs_e": -0.36764224283051355
+  },
+  "mean_len": {
+   "n": 14,
+   "e": 0.006593406593406593,
+   "rel_abs_e": -0.1252747252747253
+  },
+  "test_missing": {
+   "n": 14,
+   "e": 0.032967032967032975,
+   "rel_abs_e": 0.1164835164835165
+  },
+  "grid_slot": {
+   "n": 14,
+   "e": 0.16641005886756877,
+   "rel_abs_e": 0.4252701504393423
+  },
+  "n_categories": {
+   "n": 14,
+   "e": -0.046025683744477894,
+   "rel_abs_e": -0.08744879911450801
+  }
+ },
+ "E2_error_by_domain": {
+  "sadness": {
+   "n": 12,
+   "median_e": 0.018381323437571144
+  },
+  "anxiety": {
+   "n": 2,
+   "median_e": 0.004623946970150405
+  }
+ },
+ "E3_rel_abs_e": {
+  "le5": {
+   "n": 2,
+   "median": 0.8388405762297733
+  },
+  "gt5": {
+   "n": 12,
+   "median": 0.30916922655788137
+  }
+ },
+ "note": "descriptive; dataset level; n small",
+ "status": "completed"
+}

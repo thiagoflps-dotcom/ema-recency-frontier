@@ -1,0 +1,61 @@
+{
+ "stage": "4b-i",
+ "status": "completed",
+ "reps": 500,
+ "cells": {
+  "ar_a0.2_s0.15": [
+   0.2,
+   0.15,
+   false
+  ],
+  "ar_a0.2_s0.5": [
+   0.2,
+   0.5,
+   false
+  ],
+  "ar_a0.5_s0.15": [
+   0.5,
+   0.15,
+   false
+  ],
+  "ar_a0.5_s0.5": [
+   0.5,
+   0.5,
+   false
+  ],
+  "ar_a0.7_s0.15": [
+   0.7,
+   0.15,
+   false
+  ],
+  "ar_a0.7_s0.5": [
+   0.7,
+   0.5,
+   false
+  ],
+  "slow_a0.5_s0.5": [
+   0.5,
+   0.5,
+   true
+  ]
+ },
+ "Sb": 0.7,
+ "slow_a": 0.98,
+ "slow_share": 0.3,
+ "boot": 2000,
+ "riccati": 20000,
+ "seed_base": 20261205,
+ "seed_rule": "SEED_BASE+1e6*cell_index+1000*rep+group_index",
+ "eligibility": [
+  30,
+  15,
+  5,
+  40
+ ],
+ "parent_commit": "316deace55be950a9396391266ba6928eaa2effd",
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "data": "real masks only (dev datasets, sha256 per DATA_MANIFEST_dev.json)",
+ "groups": 9,
+ "note": "hawks (0003) excluded by rule; 9 groups"
+}
